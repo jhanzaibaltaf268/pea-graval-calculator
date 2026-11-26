@@ -12,11 +12,10 @@
 <meta name="description" content="Calculadora de concreto gratis: losa, columna o zapata. Obtén metros cúbicos, sacos de cemento, proporción de mezcla y coste, con ejemplos y resistencias.">
 <link rel="canonical" href="https://thegravelcalculators.com/es/calculadora-de-concreto">
 <link rel="alternate" hreflang="es" href="https://thegravelcalculators.com/es/calculadora-de-concreto">
-<link rel="alternate" hreflang="x-default" href="https://thegravelcalculators.com/es/calculadora-de-concreto">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=20261102d">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GravelCalc">
 <meta property="og:locale" content="es_ES">
@@ -76,6 +75,16 @@
     },
     {
       "@type": "Question",
+      "name": "¿Cuánto tarda en secar y curar el concreto?",
+      "acceptedAnswer": { "@type": "Answer", "text": "El concreto suele estar suficientemente endurecido para caminar sobre él a las 24–48 horas, pero el curado completo — el proceso químico por el que gana su resistencia final — tarda aproximadamente 28 días. Durante la primera semana es cuando gana la mayor parte de esa resistencia (en torno al 70&nbsp;%), por lo que conviene mantenerlo húmedo y evitar cargas pesadas o vehículos sobre él hasta pasados al menos 7 días." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué se diferencia el concreto del mortero?",
+      "acceptedAnswer": { "@type": "Answer", "text": "El concreto lleva cemento, arena, grava (árido grueso) y agua, lo que le da resistencia estructural para losas, soleras y cimentaciones. El mortero lleva cemento, arena y agua pero sin grava, por lo que es más trabajable pero menos resistente — se usa para pegar ladrillos, bloques o baldosas y para enlucidos, nunca como sustituto del concreto en elementos que soportan carga." }
+    },
+    {
+      "@type": "Question",
       "name": "¿Es gratuita esta calculadora de concreto?",
       "acceptedAnswer": { "@type": "Answer", "text": "Sí, es gratuita y no necesita registro." }
     },
@@ -110,17 +119,25 @@
 <header class="site-header">
   <div class="container">
     <a class="logo" href="/es/calculadora-de-grava"><span class="logo-mark">G</span>GravelCalc</a>
-    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
-    <nav class="main-nav">
-      <a href="/es/calculadora-de-grava">Calculadora de Grava</a>
-      <a href="/es/calculadora-de-concreto" aria-current="page">Calculadora de Concreto</a>
-      <a href="/">Todas las calculadoras (EN)</a>
-      <a href="/pea-gravel-calculator" class="lang-switch">🇬🇧 EN</a>
-      <a href="/de/kies-rechner" class="lang-switch">🇩🇪 DE</a>
-      <a href="/pt/calculadora-da-brita" class="lang-switch">🇧🇷 PT</a>
-      <a href="/fr/calculateur-gravier" class="lang-switch">🇫🇷 Français</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="/es/calculadora-de-grava">Grava</a>
+      <a href="/es/calculadora-de-concreto" aria-current="page">Concreto</a>
+      <a href="/es/calculadora-de-arena">Arena</a>
+      <div class="has-dropdown lang-dd">
+        <button type="button" class="dd-toggle lang-toggle" aria-expanded="false" aria-haspopup="true" aria-label="Idioma: ES"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>ES</span><svg class="caret" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="dropdown dropdown-right">
+          <a href="/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇬🇧</span>English</a>
+          <a href="/de/kies-rechner" hreflang="de" lang="de"><span class="flag" aria-hidden="true">🇩🇪</span>Deutsch</a>
+          <a href="/es/calculadora-de-grava" hreflang="es" lang="es" aria-current="true"><span class="flag" aria-hidden="true">🇪🇸</span>Español</a>
+          <a href="/fr/calculateur-gravier" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span>Français</a>
+          <a href="/pt/calculadora-da-brita" hreflang="pt-BR" lang="pt-BR"><span class="flag" aria-hidden="true">🇧🇷</span>Português</a>
+          <a href="/nl/grind-rekenen" hreflang="nl" lang="nl"><span class="flag" aria-hidden="true">🇳🇱</span>Nederlands</a>
+          <a href="/it/peso-ghiaia-metro-cubo" hreflang="it" lang="it"><span class="flag" aria-hidden="true">🇮🇹</span>Italiano</a>
+        </div>
+      </div>
     </nav>
   </div>
 </header>
@@ -311,6 +328,23 @@
     </section>
 
     <section class="block tight">
+      <h2 class="section-title">Concreto vs. hormigón: ¿es lo mismo?</h2>
+      <p>Sí, son el mismo material — la diferencia es solo de terminología según la región. En España se dice casi siempre <strong>hormigón</strong>, mientras que en la mayoría de países de Latinoamérica (México, Colombia, Perú, Argentina) se usa <strong>concreto</strong>. Ambas palabras describen la misma mezcla de cemento, arena, grava y agua que se endurece hasta formar una masa rígida y resistente. Esta calculadora funciona igual sin importar qué palabra uses — introduce tus medidas y obtienes el mismo resultado en metros cúbicos, peso y sacos.</p>
+      <p>También conviene distinguir el concreto del <strong>mortero</strong>: el mortero usa cemento, arena y agua pero sin grava, por lo que tiene menos resistencia estructural. Se usa para pegar ladrillos, bloques o baldosas, y para enlucidos — nunca para losas, soleras o cimentaciones, donde hace falta la resistencia que aporta el árido grueso del concreto.</p>
+    </section>
+
+    <section class="block tight">
+      <h2 class="section-title">Errores comunes al calcular concreto</h2>
+      <ul>
+        <li><strong>No añadir margen de desperdicio:</strong> un subsuelo irregular, pequeñas pérdidas durante el vertido o un espesor no perfectamente uniforme consumen más material del calculado. Añade siempre un 5–10&nbsp;% extra.</li>
+        <li><strong>Confundir centímetros con metros en el espesor:</strong> es el error más frecuente. Si introduces 10 en vez de 0,10 sin convertir a metros, el resultado sale 100 veces mayor de lo real — esta calculadora ya hace la conversión por ti si eliges centímetros en el campo de espesor.</li>
+        <li><strong>Mezclar unidades métricas e imperiales:</strong> si mides en pies pero introduces el valor como si fueran metros (o viceversa), el volumen resultante no tiene sentido. Usa el selector de unidades de la calculadora para evitarlo.</li>
+        <li><strong>Olvidar el pedido mínimo del hormigón a granel:</strong> la mayoría de hormigoneras exigen 3–4 m³ como mínimo. Para volúmenes menores, comparar el coste en sacos frente al recargo por carga pequeña evita sorpresas en el presupuesto.</li>
+        <li><strong>No compactar ni nivelar el subsuelo antes de verter:</strong> un terreno mal preparado obliga a usar más concreto del previsto para nivelar la superficie, y además compromete la resistencia final de la losa.</li>
+      </ul>
+    </section>
+
+    <section class="block tight">
       <h2 class="section-title">Preguntas frecuentes</h2>
       <details class="faq-item">
         <summary><h3>¿Cuánto pesa un metro cúbico de hormigón?</h3></summary>
@@ -319,6 +353,14 @@
       <details class="faq-item">
         <summary><h3>¿Cómo calculo los m³ de concreto para una columna?</h3></summary>
         <p class="faq-answer">Lado x lado x altura, o 3,14 x radio x radio x altura si es circular.</p>
+      </details>
+      <details class="faq-item">
+        <summary><h3>¿Cuánto tarda en secar y curar el concreto?</h3></summary>
+        <p class="faq-answer">El concreto suele estar suficientemente endurecido para caminar sobre él a las 24–48 horas, pero el curado completo — el proceso químico por el que gana su resistencia final — tarda aproximadamente 28 días. Durante la primera semana es cuando gana la mayor parte de esa resistencia (en torno al 70&nbsp;%), por lo que conviene mantenerlo húmedo y evitar cargas pesadas o vehículos sobre él hasta pasados al menos 7 días.</p>
+      </details>
+      <details class="faq-item">
+        <summary><h3>¿En qué se diferencia el concreto del mortero?</h3></summary>
+        <p class="faq-answer">El concreto lleva cemento, arena, grava (árido grueso) y agua, lo que le da resistencia estructural para losas, soleras y cimentaciones. El mortero lleva cemento, arena y agua pero sin grava, por lo que es más trabajable pero menos resistente — se usa para pegar ladrillos, bloques o baldosas y para enlucidos, nunca como sustituto del concreto en elementos que soportan carga.</p>
       </details>
       <details class="faq-item">
         <summary><h3>¿Es gratuita esta calculadora de concreto?</h3></summary>
@@ -334,6 +376,11 @@
     <section class="block tight">
       <h2 class="section-title">Otras calculadoras</h2>
       <div class="related-grid">
+        <a class="related-card" href="/es/calculadora-de-arena">
+          <div class="rc-kicker">Calculadora</div>
+          <h2>Calculadora de Arena</h2>
+          <p>m³, toneladas y sacos de arena.</p>
+        </a>
         <a class="related-card" href="/es/calculadora-de-grava">
           <div class="rc-kicker">Calculadora</div>
           <h2>Calculadora de Grava</h2>
@@ -377,6 +424,7 @@
         <ul>
           <li><a href="/es/calculadora-de-grava">Calculadora de Grava</a></li>
           <li><a href="/es/calculadora-de-concreto">Calculadora de Concreto</a></li>
+          <li><a href="/es/calculadora-de-arena">Calculadora de Arena</a></li>
           <li><a href="/gravel-cost-calculator">Coste (EN)</a></li>
           <li><a href="/gravel-driveway-calculator">Entrada de coche (EN)</a></li>
         </ul>
@@ -384,17 +432,21 @@
       <div>
         <h4>Idioma</h4>
         <ul>
-          <li><a href="/es/calculadora-de-grava">🇪🇸 Español</a></li>
-          <li><a href="/pea-gravel-calculator">🇬🇧 English</a></li>
-          <li><a href="/de/kies-rechner">🇩🇪 Deutsch</a></li>
-          <li><a href="/pt/calculadora-da-brita">🇧🇷 Português</a></li>
-          <li><a href="/fr/calculateur-gravier">🇫🇷 Français</a></li>
+          <li><a href="/" hreflang="en" lang="en">🇬🇧 English</a></li>
+          <li><a href="/de/kies-rechner" hreflang="de" lang="de">🇩🇪 Deutsch</a></li>
+          <li><a href="/es/calculadora-de-grava" hreflang="es" lang="es" aria-current="true">🇪🇸 Español</a></li>
+          <li><a href="/fr/calculateur-gravier" hreflang="fr" lang="fr">🇫🇷 Français</a></li>
+          <li><a href="/pt/calculadora-da-brita" hreflang="pt-BR" lang="pt-BR">🇧🇷 Português</a></li>
+          <li><a href="/nl/grind-rekenen" hreflang="nl" lang="nl">🇳🇱 Nederlands</a></li>
+          <li><a href="/it/peso-ghiaia-metro-cubo" hreflang="it" lang="it">🇮🇹 Italiano</a></li>
+          <li><a href="/de/kies-rechner" hreflang="de" lang="de">🇩🇪 Deutsch</a></li>
         </ul>
       </div>
       <div>
         <h4>Sitio</h4>
         <ul>
           <li><a href="/">GravelCalc Home (EN)</a></li>
+          <li><a href="/about">About (EN)</a></li>
           <li><a href="/privacy-policy">Privacy Policy (EN)</a></li>
           <li><a href="/contact">Contact (EN)</a></li>
         </ul>
@@ -407,7 +459,7 @@
   </div>
 </footer>
 
-<script src="/main.js"></script>
+<script src="/main.js?v=20261102d"></script>
 <script>
 (function () {
   var unit = "metric";

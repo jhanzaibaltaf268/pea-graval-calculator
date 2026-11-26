@@ -11,15 +11,18 @@
 <title>Kies Rechner: Kubikmeter, Tonnen &amp; Big Bags berechnen</title>
 <meta name="description" content="Kostenloser Kies Rechner: Fläche und Schütthöhe eingeben und Kubikmeter, Tonnen und Big Bags berechnen. Mit Dichte-Tabelle, Aufbau für Einfahrt und Beispielen.">
 <link rel="canonical" href="https://thegravelcalculators.com/de/kies-rechner">
+<link rel="alternate" hreflang="en" href="https://thegravelcalculators.com/">
 <link rel="alternate" hreflang="de" href="https://thegravelcalculators.com/de/kies-rechner">
-<link rel="alternate" hreflang="en" href="https://thegravelcalculators.com/pea-gravel-calculator">
 <link rel="alternate" hreflang="es" href="https://thegravelcalculators.com/es/calculadora-de-grava">
+<link rel="alternate" hreflang="fr" href="https://thegravelcalculators.com/fr/calculateur-gravier">
 <link rel="alternate" hreflang="pt-BR" href="https://thegravelcalculators.com/pt/calculadora-da-brita">
-<link rel="alternate" hreflang="x-default" href="https://thegravelcalculators.com/pea-gravel-calculator">
+<link rel="alternate" hreflang="nl" href="https://thegravelcalculators.com/nl/grind-rekenen">
+<link rel="alternate" hreflang="it" href="https://thegravelcalculators.com/it/peso-ghiaia-metro-cubo">
+<link rel="alternate" hreflang="x-default" href="https://thegravelcalculators.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=20261102d">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GravelCalc">
 <meta property="og:locale" content="de_DE">
@@ -108,16 +111,35 @@
 <header class="site-header">
   <div class="container">
     <a class="logo" href="/de/kies-rechner"><span class="logo-mark">G</span>GravelCalc</a>
-    <button class="nav-toggle" aria-label="Menü umschalten" aria-expanded="false">
+    <button class="nav-toggle" aria-label="Menü" aria-expanded="false" aria-controls="mainNav">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
-    <nav class="main-nav">
+    <nav class="main-nav" id="mainNav">
       <a href="/de/kies-rechner" aria-current="page">Kies Rechner</a>
-      <a href="/">Alle Rechner (EN)</a>
-      <a href="/pea-gravel-calculator" class="lang-switch">🇬🇧 English</a>
-      <a href="/es/calculadora-de-grava" class="lang-switch">🇪🇸 Español</a>
-      <a href="/pt/calculadora-da-brita" class="lang-switch">🇧🇷 Português</a>
-      <a href="/fr/calculateur-gravier" class="lang-switch">🇫🇷 Français</a>
+      <a href="/de/splitt-rechner">Splitt Rechner</a>
+      <a href="/de/schotter-rechner">Schotter Rechner</a>
+      <a href="/de/sand-rechner">Sand Rechner</a>
+      <div class="has-dropdown">
+        <button type="button" class="dd-toggle" aria-expanded="false" aria-haspopup="true">Mehr Rechner<svg class="caret" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="dropdown">
+          <a href="/de/mutterboden-rechner">Mutterboden Rechner</a>
+          <a href="/de/kies-gewicht-pro-m3">Kies Gewicht pro m³</a>
+          <a href="/de/aquarium-kies-rechner">Aquarium Kies Rechner</a>
+          <a href="/de/sandkasten-rechner">Sandkasten Rechner</a>
+        </div>
+      </div>
+      <div class="has-dropdown lang-dd">
+        <button type="button" class="dd-toggle lang-toggle" aria-expanded="false" aria-haspopup="true" aria-label="Sprache: DE"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>DE</span><svg class="caret" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="dropdown dropdown-right">
+          <a href="/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇬🇧</span>English</a>
+          <a href="/de/kies-rechner" hreflang="de" lang="de" aria-current="true"><span class="flag" aria-hidden="true">🇩🇪</span>Deutsch</a>
+          <a href="/es/calculadora-de-grava" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span>Español</a>
+          <a href="/fr/calculateur-gravier" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span>Français</a>
+          <a href="/pt/calculadora-da-brita" hreflang="pt-BR" lang="pt-BR"><span class="flag" aria-hidden="true">🇧🇷</span>Português</a>
+          <a href="/nl/grind-rekenen" hreflang="nl" lang="nl"><span class="flag" aria-hidden="true">🇳🇱</span>Nederlands</a>
+          <a href="/it/peso-ghiaia-metro-cubo" hreflang="it" lang="it"><span class="flag" aria-hidden="true">🇮🇹</span>Italiano</a>
+        </div>
+      </div>
     </nav>
   </div>
 </header>
@@ -207,8 +229,9 @@
     </section>
 
     <section class="block tight">
-      <h2 class="section-title">Wie viel Kies brauche ich?</h2>
+      <h2 class="section-title">Kiesmenge berechnen: wie viel Kies brauche ich?</h2>
       <p>Fläche mal Höhe ergibt das Volumen:</p>
+      <p>Die Berechnung der Kiesmenge ist immer gleich: Fläche mal Schütthöhe ergibt das Volumen, danach rechnen Sie über die Schüttdichte in Tonnen um. So können Sie die Menge Kies berechnen, egal ob für Zierkies im Beet oder für eine Tragschicht. Ein eigener Zierkies Rechner ist nicht nötig, weil nur die Schüttdichte anders ist.</p>
       <div class="formula-box">
         Kubikmeter = Länge (m) x Breite (m) x Höhe (m)
       </div>
@@ -326,6 +349,41 @@
       <h2 class="section-title">Weitere Rechner</h2>
       <p class="help-text">Die englischen Rechner: Gravel Calculator, Gravel Cost Calculator.</p>
       <div class="related-grid">
+        <a class="related-card" href="/de/sandkasten-rechner">
+          <div class="rc-kicker">Rechner</div>
+          <h2>Sandkasten Rechner</h2>
+          <p>Spielsand in Litern, kg und Säcken.</p>
+        </a>
+        <a class="related-card" href="/de/aquarium-kies-rechner">
+          <div class="rc-kicker">Rechner</div>
+          <h2>Aquarium Kies Rechner</h2>
+          <p>Kies fürs Aquarium in Litern und kg.</p>
+        </a>
+        <a class="related-card" href="/de/splitt-rechner">
+          <div class="rc-kicker">Rechner</div>
+          <h2>Splitt Rechner</h2>
+          <p>Menge Splitt in m³ und Tonnen.</p>
+        </a>
+        <a class="related-card" href="/de/schotter-rechner">
+          <div class="rc-kicker">Rechner</div>
+          <h2>Schotter Rechner</h2>
+          <p>Schotter für Tragschicht und Einfahrt.</p>
+        </a>
+        <a class="related-card" href="/de/sand-rechner">
+          <div class="rc-kicker">Rechner</div>
+          <h2>Sand Rechner</h2>
+          <p>Sand für Sandkasten und Pflaster.</p>
+        </a>
+        <a class="related-card" href="/de/mutterboden-rechner">
+          <div class="rc-kicker">Rechner</div>
+          <h2>Mutterboden Rechner</h2>
+          <p>Erde für Rasen und Beet.</p>
+        </a>
+        <a class="related-card" href="/de/kies-gewicht-pro-m3">
+          <div class="rc-kicker">Rechner</div>
+          <h2>Kies Gewicht pro m³</h2>
+          <p>Wie viel wiegt ein Kubikmeter Kies?</p>
+        </a>
         <a class="related-card" href="/pea-gravel-calculator">
           <div class="rc-kicker">Calculator (EN)</div>
           <h2>Gravel Calculator</h2>
@@ -393,6 +451,8 @@
         <h4>Rechner</h4>
         <ul>
           <li><a href="/de/kies-rechner">Kies Rechner</a></li>
+          <li><a href="/de/aquarium-kies-rechner">Aquarium Kies Rechner</a></li>
+          <li><a href="/de/sandkasten-rechner">Sandkasten Rechner</a></li>
           <li><a href="/gravel-cost-calculator">Kosten (EN)</a></li>
           <li><a href="/gravel-driveway-calculator">Einfahrt (EN)</a></li>
           <li><a href="/river-rock-calculator">Flusskies (EN)</a></li>
@@ -401,17 +461,21 @@
       <div>
         <h4>Sprache</h4>
         <ul>
-          <li><a href="/de/kies-rechner">🇩🇪 Deutsch</a></li>
-          <li><a href="/pea-gravel-calculator">🇬🇧 English</a></li>
-          <li><a href="/es/calculadora-de-grava">🇪🇸 Español</a></li>
-          <li><a href="/pt/calculadora-da-brita">🇧🇷 Português</a></li>
-          <li><a href="/fr/calculateur-gravier">🇫🇷 Français</a></li>
+          <li><a href="/" hreflang="en" lang="en">🇬🇧 English</a></li>
+          <li><a href="/de/kies-rechner" hreflang="de" lang="de" aria-current="true">🇩🇪 Deutsch</a></li>
+          <li><a href="/es/calculadora-de-grava" hreflang="es" lang="es">🇪🇸 Español</a></li>
+          <li><a href="/fr/calculateur-gravier" hreflang="fr" lang="fr">🇫🇷 Français</a></li>
+          <li><a href="/pt/calculadora-da-brita" hreflang="pt-BR" lang="pt-BR">🇧🇷 Português</a></li>
+          <li><a href="/nl/grind-rekenen" hreflang="nl" lang="nl">🇳🇱 Nederlands</a></li>
+          <li><a href="/it/peso-ghiaia-metro-cubo" hreflang="it" lang="it">🇮🇹 Italiano</a></li>
+          <li><a href="/de/kies-rechner" hreflang="de" lang="de" aria-current="true">🇩🇪 Deutsch</a></li>
         </ul>
       </div>
       <div>
         <h4>Seite</h4>
         <ul>
           <li><a href="/">GravelCalc Home (EN)</a></li>
+          <li><a href="/about">About (EN)</a></li>
           <li><a href="/privacy-policy">Privacy Policy (EN)</a></li>
           <li><a href="/contact">Contact (EN)</a></li>
         </ul>
@@ -424,7 +488,7 @@
   </div>
 </footer>
 
-<script src="/main.js"></script>
+<script src="/main.js?v=20261102d"></script>
 <script>
 (function () {
   var unit = "metric";

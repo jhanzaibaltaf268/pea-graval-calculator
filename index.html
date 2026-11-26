@@ -14,12 +14,15 @@
 <link rel="alternate" hreflang="en" href="https://thegravelcalculators.com/">
 <link rel="alternate" hreflang="de" href="https://thegravelcalculators.com/de/kies-rechner">
 <link rel="alternate" hreflang="es" href="https://thegravelcalculators.com/es/calculadora-de-grava">
+<link rel="alternate" hreflang="fr" href="https://thegravelcalculators.com/fr/calculateur-gravier">
 <link rel="alternate" hreflang="pt-BR" href="https://thegravelcalculators.com/pt/calculadora-da-brita">
+<link rel="alternate" hreflang="nl" href="https://thegravelcalculators.com/nl/grind-rekenen">
+<link rel="alternate" hreflang="it" href="https://thegravelcalculators.com/it/peso-ghiaia-metro-cubo">
 <link rel="alternate" hreflang="x-default" href="https://thegravelcalculators.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=20261102d">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GravelCalc">
 <meta property="og:locale" content="en_US">
@@ -44,7 +47,7 @@
   "browserRequirements": "Requires JavaScript",
   "description": "Free gravel calculator for cubic yards, tons and cost, with weight by material, conversion tables and worked examples.",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "dateModified": "2026-10-30"
+  "dateModified": "2026-11-02"
 }
 </script>
 <script type="application/ld+json">
@@ -104,29 +107,49 @@
 <header class="site-header">
   <div class="container">
     <a class="logo" href="/"><span class="logo-mark">G</span>GravelCalc</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
-    <nav class="main-nav">
+    <nav class="main-nav" id="mainNav">
       <a href="/" aria-current="page">Home</a>
-      <a href="/pea-gravel-calculator">Pea Gravel</a>
       <a href="/gravel-driveway-calculator">Driveway</a>
       <a href="/gravel-cost-calculator">Cost</a>
       <a href="/cubic-yards-calculator">Cubic Yards</a>
-      <a href="/river-rock-calculator">River Rock</a>
-      <a href="/square-feet-to-cubic-yards">Sq Ft → CY</a>
       <div class="has-dropdown">
-        <a href="/how-much-gravel-do-i-need">Guides</a>
+        <button type="button" class="dd-toggle" aria-expanded="false" aria-haspopup="true">Calculators<svg class="caret" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="dropdown">
+          <a href="/pea-gravel-calculator">Pea Gravel</a>
+          <a href="/river-rock-calculator">River Rock</a>
+          <a href="/stone-calculator">Stone</a>
+          <a href="/sand-calculator">Sand</a>
+          <a href="/topsoil-calculator">Topsoil</a>
+          <a href="/paver-base-calculator">Paver Base</a>
+          <a href="/road-base-calculator">Road Base</a>
+          <a href="/french-drain-gravel-calculator">French Drain Gravel</a>
+          <a href="/aquarium-gravel-calculator">Aquarium Gravel</a>
+          <a href="/square-feet-to-cubic-yards">Sq Ft → Cubic Yards</a>
+        </div>
+      </div>
+      <div class="has-dropdown">
+        <button type="button" class="dd-toggle" aria-expanded="false" aria-haspopup="true">Guides<svg class="caret" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <div class="dropdown">
           <a href="/how-much-gravel-do-i-need">How Much Do I Need</a>
           <a href="/types-of-gravel">Types of Gravel</a>
           <a href="/gravel-depth-guide">Gravel Depth Guide</a>
         </div>
       </div>
-      <a href="/de/kies-rechner" class="lang-switch">🇩🇪 DE</a>
-      <a href="/es/calculadora-de-grava" class="lang-switch">🇪🇸 ES</a>
-      <a href="/pt/calculadora-da-brita" class="lang-switch">🇧🇷 PT</a>
-      <a href="/fr/calculateur-gravier" class="lang-switch">🇫🇷 Français</a>
+      <div class="has-dropdown lang-dd">
+        <button type="button" class="dd-toggle lang-toggle" aria-expanded="false" aria-haspopup="true" aria-label="Language: EN"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>EN</span><svg class="caret" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="dropdown dropdown-right">
+          <a href="/" hreflang="en" lang="en" aria-current="true"><span class="flag" aria-hidden="true">🇬🇧</span>English</a>
+          <a href="/de/kies-rechner" hreflang="de" lang="de"><span class="flag" aria-hidden="true">🇩🇪</span>Deutsch</a>
+          <a href="/es/calculadora-de-grava" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span>Español</a>
+          <a href="/fr/calculateur-gravier" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span>Français</a>
+          <a href="/pt/calculadora-da-brita" hreflang="pt-BR" lang="pt-BR"><span class="flag" aria-hidden="true">🇧🇷</span>Português</a>
+          <a href="/nl/grind-rekenen" hreflang="nl" lang="nl"><span class="flag" aria-hidden="true">🇳🇱</span>Nederlands</a>
+          <a href="/it/peso-ghiaia-metro-cubo" hreflang="it" lang="it"><span class="flag" aria-hidden="true">🇮🇹</span>Italiano</a>
+        </div>
+      </div>
     </nav>
   </div>
 </header>
@@ -138,6 +161,7 @@
       <span class="eyebrow">Free calculator hub</span>
       <h1>Gravel Calculator</h1>
       <p class="lede">A cubic yard of gravel covers about 108 square feet at 3 inches deep and weighs roughly 1.4 tons. Enter your length, width and depth below to see how many cubic yards and tons of gravel you need, with an optional cost estimate and a 10% allowance for compaction and waste.</p>
+      <p class="updated">Last updated <time datetime="2026-11-02">November 2, 2026</time>. Figures are planning estimates; confirm density and quantity with your supplier.</p>
     </section>
 
     <section class="calc-card" aria-label="Gravel calculator">
@@ -181,6 +205,7 @@
                   <option value="1.5">Crushed Stone</option>
                   <option value="1.5">Road Base / Crush &amp; Run</option>
                   <option value="1.4">Decorative Gravel</option>
+                  <option value="1.4">3/4 Inch Gravel / Crushed Stone</option>
                 </select>
               </div>
             </div>
@@ -202,6 +227,12 @@
             <span class="rs-name">Cubic feet</span>
             <span><span class="rs-value" id="outFeet">0.00</span><span class="rs-unit">ft³</span></span>
           </div>
+          <div class="result-stat order-line">
+            <span class="rs-name">Order with 10% extra</span>
+            <span><span class="rs-value" id="outOrderYards">0.00</span><span class="rs-unit">yd³</span><span class="rs-tons"><span id="outOrderTons">0.00</span> tons</span></span>
+          </div>
+          <button type="button" class="copy-btn" id="copyOrder">Copy order summary</button>
+          <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
         </div>
       </div>
     </section>
@@ -213,6 +244,9 @@
         cubic yards = length (ft) × width (ft) × depth (in) ÷ 324
       </div>
       <p>Then multiply by the material's density to get tons. Add 10% for compaction and waste.</p>
+
+      <h3>Gravel tonnage calculator: from yards to tons</h3>
+      <p>Quarries sell by the ton, so the tonnage is the number to order. Multiply cubic yards by about 1.4 tons per cubic yard. This yard of gravel calculator does both steps for you: enter the area above and read the cubic yards and the tons together. If you already know the area, the <a href="/square-feet-to-cubic-yards">gravel square foot calculator</a> starts from square feet.</p>
 
       <h3>Worked examples</h3>
       <ul>
@@ -236,6 +270,42 @@
             <tr><td>2</td><td>2.8</td><td>10</td><td>14.0</td></tr>
             <tr><td>3</td><td>4.2</td><td>15</td><td>21.0</td></tr>
             <tr><td>5</td><td>7.0</td><td>20</td><td>28.0</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block tight">
+      <h2 class="section-title">How much is 1, 2, 5 or 6 tons of gravel?</h2>
+      <p>One ton of gravel is about 0.71 cubic yards (at 1.4 tons per cubic yard), enough to cover about 77 square feet at 3 inches deep. The price depends on your supplier: multiply the tons by their price per ton, or the cubic yards by their price per yard. One cubic yard of gravel is 27 cubic feet and weighs about 1.4 tons.</p>
+      <div class="formula-box">
+        cost = tons × price per ton &nbsp;or&nbsp; cost = cubic yards × price per cubic yard
+      </div>
+      <div class="table-wrap">
+        <table class="guide-table">
+          <thead><tr><th>Gravel</th><th>Cubic yards</th><th>Covers at 3 in</th><th>Covers at 4 in</th></tr></thead>
+          <tbody>
+            <tr><td>1 cubic yard</td><td>1.00 (1.4 tons)</td><td>108 sq ft</td><td>81 sq ft</td></tr>
+            <tr><td>1 ton</td><td>0.71</td><td>77 sq ft</td><td>58 sq ft</td></tr>
+            <tr><td>2 tons</td><td>1.43</td><td>154 sq ft</td><td>116 sq ft</td></tr>
+            <tr><td>5 tons</td><td>3.57</td><td>386 sq ft</td><td>289 sq ft</td></tr>
+            <tr><td>6 tons</td><td>4.29</td><td>463 sq ft</td><td>347 sq ft</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="help-text">Based on 1.4 tons per cubic yard. Confirm the density with your supplier.</p>
+
+      <h3>Convert square yards to tons</h3>
+      <p>A square yard is 9 square feet. Tons per square yard depend on the depth: tons = depth in inches ÷ 36 × 1.4. For example, 1 square yard at 3 inches deep holds about 0.16 tons.</p>
+      <div class="table-wrap">
+        <table class="guide-table">
+          <thead><tr><th>Depth</th><th>Tons per square yard</th><th>Square yards per ton</th></tr></thead>
+          <tbody>
+            <tr><td>1 inch</td><td>0.05</td><td>18.5</td></tr>
+            <tr><td>2 inches</td><td>0.11</td><td>9.3</td></tr>
+            <tr><td>3 inches</td><td>0.16</td><td>6.2</td></tr>
+            <tr><td>4 inches</td><td>0.22</td><td>4.6</td></tr>
+            <tr><td>6 inches</td><td>0.33</td><td>3.1</td></tr>
           </tbody>
         </table>
       </div>
@@ -287,53 +357,14 @@
     </section>
 
     <section class="block tight">
-      <h2 class="section-title">How deep should gravel be?</h2>
-      <div class="table-wrap">
-        <table class="guide-table">
-          <thead><tr><th>Project</th><th>Typical depth</th></tr></thead>
-          <tbody>
-            <tr><td>Garden bed or mulch-replacement cover</td><td>1 to 2 inches</td></tr>
-            <tr><td>Path or walkway</td><td>2 inches</td></tr>
-            <tr><td>Patio or shed base</td><td>3 to 4 inches over a compacted base</td></tr>
-            <tr><td>Driveway</td><td>4 to 6 inches or more, in layers</td></tr>
-            <tr><td>French drain</td><td>fill the trench, usually 12 inches or more</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>See the <a href="/gravel-depth-guide">Gravel Depth Guide</a> for layers, compaction and base preparation.</p>
-    </section>
-
-    <section class="block tight">
-      <h2 class="section-title">Gravel for a driveway: layers matter</h2>
-      <p>A driveway lasts when it is built in layers: a coarse subbase (4 to 6 inches), a base course of #57 crushed stone (2 to 3 inches) and a surface of stone with fines (1 to 2 inches). Calculate each layer on its own and add them. The <a href="/gravel-driveway-calculator">Gravel Driveway Calculator</a> does this for you.</p>
-
-      <h3>What is #57 gravel?</h3>
-      <p>#57 is a clean, angular crushed stone between about 3/4 and 1 inch, named under the ASTM D448 sizing system. It drains well, locks together under load, and is the usual choice for base courses, drainage and driveways.</p>
-    </section>
-
-    <section class="block tight">
-      <h2 class="section-title">Gravel cost</h2>
-      <div class="formula-box">
-        cost = tons × price per ton
-      </div>
-      <p>Or cubic yards x price per cubic yard. Delivery, spreading and compaction are extra. A cubic yard of gravel costs less the closer you are to the quarry, so compare two or three local suppliers priced per ton delivered. The <a href="/gravel-cost-calculator">Gravel Cost Calculator</a> turns your quantity into a full estimate.</p>
-    </section>
-
-    <section class="block tight">
-      <h2 class="section-title">Types of gravel</h2>
-      <div class="table-wrap">
-        <table class="guide-table">
-          <thead><tr><th>Type</th><th>Best for</th></tr></thead>
-          <tbody>
-            <tr><td>Pea gravel</td><td>Paths, patios, play areas, drainage</td></tr>
-            <tr><td>#57 crushed stone</td><td>Driveway base, drainage, concrete aggregate</td></tr>
-            <tr><td>Crusher run</td><td>Subbase, surface that compacts firm</td></tr>
-            <tr><td>River rock</td><td>Decorative beds, dry creek beds</td></tr>
-            <tr><td>Decomposed granite</td><td>Natural-looking paths and patios</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>Compare them all in <a href="/types-of-gravel">Types of Gravel</a>.</p>
+      <h2 class="section-title">Plan the rest of your project</h2>
+      <p>This page gives you the volume and weight. For the next decision, use the page built for it:</p>
+      <ul>
+        <li><strong>Depth:</strong> most paths and garden beds need 2 inches, patio bases 3 to 4 inches, and driveways 4 to 6 inches or more. The <a href="/gravel-depth-guide">Gravel Depth Guide</a> covers layers and compaction.</li>
+        <li><strong>Driveways:</strong> they last when built in layers, with a coarse subbase, a base course and a surface layer. The <a href="/gravel-driveway-calculator">Gravel Driveway Calculator</a> works out each layer.</li>
+        <li><strong>Cost:</strong> cost is tons times the delivered price per ton. The <a href="/gravel-cost-calculator">Gravel Cost Calculator</a> turns your quantity into a full estimate.</li>
+        <li><strong>Which stone:</strong> pea gravel, #57 crushed stone, crusher run and river rock suit different jobs. <a href="/types-of-gravel">Types of Gravel</a> compares them.</li>
+      </ul>
     </section>
 
     <section class="block tight">
@@ -363,6 +394,12 @@
         <summary><h3>Is this gravel calculator free to use?</h3></summary>
         <p class="faq-answer">Yes, it is free and needs no sign-up.</p>
       </details>
+    </section>
+
+    <section class="block tight">
+      <h2 class="section-title">About GravelCalc</h2>
+      <p>GravelCalc is a set of free, no-signup calculators for gravel, stone and other bulk aggregate. Each page uses the same volume formula and the same stated densities, so the numbers agree from one calculator to the next. Nothing here is sponsored by a quarry or supplier, and the calculators do not ask for or store personal details.</p>
+      <p>The planning densities on this page are typical values, not measurements of your delivery. If a figure here does not match what your supplier quotes, trust the supplier and <a href="/contact">tell us through the contact page</a> so we can check it.</p>
     </section>
 
     <section class="block tight">
@@ -403,6 +440,41 @@
           <h2>Square Feet to Cubic Yards Calculator</h2>
           <p>Already know the area? Start here.</p>
         </a>
+        <a class="related-card" href="/stone-calculator">
+          <div class="rc-kicker">Calculator</div>
+          <h2>Stone Calculator</h2>
+          <p>Tons and cubic yards of crushed stone and landscape rock.</p>
+        </a>
+        <a class="related-card" href="/sand-calculator">
+          <div class="rc-kicker">Calculator</div>
+          <h2>Sand Calculator</h2>
+          <p>Sand for sandboxes, pavers and arenas.</p>
+        </a>
+        <a class="related-card" href="/topsoil-calculator">
+          <div class="rc-kicker">Calculator</div>
+          <h2>Topsoil Calculator</h2>
+          <p>Cubic yards of topsoil by depth.</p>
+        </a>
+        <a class="related-card" href="/paver-base-calculator">
+          <div class="rc-kicker">Calculator</div>
+          <h2>Paver Base Calculator</h2>
+          <p>Base stone and bedding sand for pavers.</p>
+        </a>
+        <a class="related-card" href="/road-base-calculator">
+          <div class="rc-kicker">Calculator</div>
+          <h2>Road Base Calculator</h2>
+          <p>Base course tons with a compaction allowance.</p>
+        </a>
+        <a class="related-card" href="/french-drain-gravel-calculator">
+          <div class="rc-kicker">Calculator</div>
+          <h2>French Drain Gravel Calculator</h2>
+          <p>Drain rock and filter fabric for a trench.</p>
+        </a>
+        <a class="related-card" href="/aquarium-gravel-calculator">
+          <div class="rc-kicker">Calculator</div>
+          <h2>Fish Tank Gravel Calculator</h2>
+          <p>Pounds of gravel or sand for an aquarium.</p>
+        </a>
         <a class="related-card" href="/how-much-gravel-do-i-need">
           <div class="rc-kicker">Guide</div>
           <h2>How Much Gravel Do I Need?</h2>
@@ -417,6 +489,88 @@
           <div class="rc-kicker">Guide</div>
           <h2>Types of Gravel</h2>
           <p>Compare pea gravel with other aggregates.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="block tight">
+      <h2 class="section-title">Calculators in other languages</h2>
+      <p>GravelCalc also runs local calculators for sand, topsoil, gravel weight and drainage in German, French, Spanish, Portuguese and Dutch.</p>
+      <div class="related-grid">
+        <a class="related-card" href="/de/splitt-rechner" hreflang="de" lang="de">
+          <div class="rc-kicker">Deutsch</div>
+          <h2>Splitt Rechner</h2>
+          <p>Menge Splitt in m³ und Tonnen berechnen.</p>
+        </a>
+        <a class="related-card" href="/de/schotter-rechner" hreflang="de" lang="de">
+          <div class="rc-kicker">Deutsch</div>
+          <h2>Schotter Rechner</h2>
+          <p>Schottermenge in m³ und Tonnen berechnen.</p>
+        </a>
+        <a class="related-card" href="/de/sand-rechner" hreflang="de" lang="de">
+          <div class="rc-kicker">Deutsch</div>
+          <h2>Sand Rechner</h2>
+          <p>Menge in m³, Tonnen und kg berechnen.</p>
+        </a>
+        <a class="related-card" href="/de/mutterboden-rechner" hreflang="de" lang="de">
+          <div class="rc-kicker">Deutsch</div>
+          <h2>Mutterboden Rechner</h2>
+          <p>Menge für Rasen und Beet berechnen.</p>
+        </a>
+        <a class="related-card" href="/de/kies-gewicht-pro-m3" hreflang="de" lang="de">
+          <div class="rc-kicker">Deutsch</div>
+          <h2>Kies Gewicht pro m³</h2>
+          <p>Wie viel wiegt 1 Kubikmeter Kies?</p>
+        </a>
+        <a class="related-card" href="/de/aquarium-kies-rechner" hreflang="de" lang="de">
+          <div class="rc-kicker">Deutsch</div>
+          <h2>Aquarium Kies Rechner</h2>
+          <p>Wie viel kg Kies ins Aquarium?</p>
+        </a>
+        <a class="related-card" href="/de/sandkasten-rechner" hreflang="de" lang="de">
+          <div class="rc-kicker">Deutsch</div>
+          <h2>Sandkasten Rechner</h2>
+          <p>Wie viel Sand braucht der Sandkasten?</p>
+        </a>
+        <a class="related-card" href="/fr/calcul-gravier-au-m2" hreflang="fr" lang="fr">
+          <div class="rc-kicker">Français</div>
+          <h2>Calcul Gravier au m²</h2>
+          <p>Formule, tableau et calculatrice.</p>
+        </a>
+        <a class="related-card" href="/fr/calcul-gravier-m3" hreflang="fr" lang="fr">
+          <div class="rc-kicker">Français</div>
+          <h2>Calcul Gravier m³</h2>
+          <p>Volume, poids, tonnes et sacs de 25 kg.</p>
+        </a>
+        <a class="related-card" href="/fr/drain-francais" hreflang="fr" lang="fr">
+          <div class="rc-kicker">Français</div>
+          <h2>Drain Français</h2>
+          <p>Gravier, tranchée et pose : guide complet.</p>
+        </a>
+        <a class="related-card" href="/fr/calcul-sable" hreflang="fr" lang="fr">
+          <div class="rc-kicker">Français</div>
+          <h2>Calcul Sable</h2>
+          <p>m³, tonnes et sacs de sable.</p>
+        </a>
+        <a class="related-card" href="/es/calculadora-de-concreto" hreflang="es" lang="es">
+          <div class="rc-kicker">Español</div>
+          <h2>Calculadora de Concreto</h2>
+          <p>m³, sacos, mezcla y precio.</p>
+        </a>
+        <a class="related-card" href="/es/calculadora-de-arena" hreflang="es" lang="es">
+          <div class="rc-kicker">Español</div>
+          <h2>Calculadora de Arena</h2>
+          <p>m³, toneladas y sacos de arena.</p>
+        </a>
+        <a class="related-card" href="/pt/calculadora-de-areia" hreflang="pt-BR" lang="pt-BR">
+          <div class="rc-kicker">Português</div>
+          <h2>Calculadora de Areia</h2>
+          <p>m³, toneladas e sacos de 20 kg.</p>
+        </a>
+        <a class="related-card" href="/nl/zand-rekenen" hreflang="nl" lang="nl">
+          <div class="rc-kicker">Nederlands</div>
+          <h2>Zand berekenen</h2>
+          <p>Kuub zand, ophoogzand en ton.</p>
         </a>
       </div>
     </section>
@@ -440,6 +594,13 @@
           <li><a href="/cubic-yards-calculator">Cubic Yards</a></li>
           <li><a href="/river-rock-calculator">River Rock</a></li>
           <li><a href="/square-feet-to-cubic-yards">Sq Ft → Cubic Yards</a></li>
+          <li><a href="/stone-calculator">Stone Calculator</a></li>
+          <li><a href="/sand-calculator">Sand Calculator</a></li>
+          <li><a href="/topsoil-calculator">Topsoil Calculator</a></li>
+          <li><a href="/paver-base-calculator">Paver Base Calculator</a></li>
+          <li><a href="/road-base-calculator">Road Base Calculator</a></li>
+          <li><a href="/french-drain-gravel-calculator">French Drain Gravel</a></li>
+          <li><a href="/aquarium-gravel-calculator">Aquarium Gravel</a></li>
           <li><a href="/es/calculadora-de-concreto">Concrete Calculator (ES)</a></li>
         </ul>
       </div>
@@ -455,12 +616,17 @@
         <h4>Site</h4>
         <ul>
           <li><a href="/">Home</a></li>
+          <li><a href="/about">About</a></li>
           <li><a href="/privacy-policy">Privacy Policy</a></li>
           <li><a href="/contact">Contact</a></li>
-          <li><a href="/de/kies-rechner">🇩🇪 Deutsch</a></li>
-          <li><a href="/es/calculadora-de-grava">🇪🇸 Español</a></li>
-          <li><a href="/pt/calculadora-da-brita">🇧🇷 Português</a></li>
-          <li><a href="/fr/calculateur-gravier">🇫🇷 Français</a></li>
+          <li><a href="/" hreflang="en" lang="en" aria-current="true">🇬🇧 English</a></li>
+          <li><a href="/de/kies-rechner" hreflang="de" lang="de">🇩🇪 Deutsch</a></li>
+          <li><a href="/es/calculadora-de-grava" hreflang="es" lang="es">🇪🇸 Español</a></li>
+          <li><a href="/fr/calculateur-gravier" hreflang="fr" lang="fr">🇫🇷 Français</a></li>
+          <li><a href="/pt/calculadora-da-brita" hreflang="pt-BR" lang="pt-BR">🇧🇷 Português</a></li>
+          <li><a href="/nl/grind-rekenen" hreflang="nl" lang="nl">🇳🇱 Nederlands</a></li>
+          <li><a href="/it/peso-ghiaia-metro-cubo" hreflang="it" lang="it">🇮🇹 Italiano</a></li>
+          <li><a href="/de/kies-rechner" hreflang="de" lang="de">🇩🇪 Deutsch</a></li>
         </ul>
       </div>
     </div>
@@ -471,7 +637,7 @@
   </div>
 </footer>
 
-<script src="/main.js"></script>
+<script src="/main.js?v=20261102d"></script>
 <script>
 (function () {
   var unit = "imperial";
@@ -484,6 +650,12 @@
   var outYards = document.getElementById("outYards");
   var outTons = document.getElementById("outTons");
   var outFeet = document.getElementById("outFeet");
+  var outOrderYards = document.getElementById("outOrderYards");
+  var outOrderTons = document.getElementById("outOrderTons");
+  var copyBtn = document.getElementById("copyOrder");
+  var copyStatus = document.getElementById("copyStatus");
+  var last = { yards: 0, tons: 0, orderYards: 0, orderTons: 0 };
+  var copiedText = "";
 
   function setUnit(u) {
     unit = u;
@@ -509,7 +681,40 @@
     outYards.textContent = GRAVEL.fmt(vol.cubicYards, 2);
     outTons.textContent = GRAVEL.fmt(tons, 2);
     outFeet.textContent = GRAVEL.fmt(vol.cubicFeet, 2);
+
+    last = { yards: vol.cubicYards, tons: tons, orderYards: vol.cubicYards * 1.1, orderTons: tons * 1.1 };
+    outOrderYards.textContent = GRAVEL.fmt(last.orderYards, 2);
+    outOrderTons.textContent = GRAVEL.fmt(last.orderTons, 2);
+    if (copiedText && summaryText() !== copiedText) { copyStatus.textContent = ""; copiedText = ""; }
   }
+
+  function summaryText() {
+    var m = materialSel.options[materialSel.selectedIndex];
+    var u = unit === "imperial" ? { l: "ft", d: "in" } : { l: "m", d: "cm" };
+    return "Gravel estimate: " + lenIn.value + " " + u.l + " x " + widIn.value + " " + u.l + " x " + depIn.value + " " + u.d +
+      " deep, " + m.textContent + " (about " + materialSel.value + " tons per cubic yard).\n" +
+      "Volume: " + GRAVEL.fmt(last.yards, 2) + " cubic yards (" + GRAVEL.fmt(last.tons, 2) + " tons).\n" +
+      "Order with 10% extra: " + GRAVEL.fmt(last.orderYards, 2) + " cubic yards (" + GRAVEL.fmt(last.orderTons, 2) + " tons).\n" +
+      "Planning estimate from thegravelcalculators.com. Confirm density and quantity with your supplier.";
+  }
+
+  function copyOrder() {
+    calc();
+    var text = summaryText();
+    function done(ok) { copiedText = ok ? text : ""; copyStatus.textContent = ok ? "\u2713 Copied. Paste it into a message or quote request." : "Copy failed. Select the numbers above instead."; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+      return;
+    }
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    done(ok);
+  }
+  copyBtn.addEventListener("click", copyOrder);
 
   var debounced = debounce(calc, 50);
   [lenIn, widIn, depIn, materialSel].forEach(function (el) {
